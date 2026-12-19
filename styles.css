@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(135deg,#0f766e,#134e4a);min-height:100vh;display:flex;justify-content:center;padding:24px 16px;color:#0f172a}
+.card{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.25);height:fit-content}
+h1{margin:0 0 4px;font-size:1.7rem}
+h2{font-size:1.05rem;margin:24px 0 8px}
+.sub{color:#475569;margin:0 0 20px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:.85rem;font-weight:600;color:#334155}
+input,select{font-size:1.05rem;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;width:100%}
+input:focus,select:focus{outline:2px solid #0f766e;border-color:transparent}
+.pair{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end;margin-top:14px}
+#swapBtn{font-size:1.2rem;padding:9px 14px;border:1px solid #cbd5e1;background:#f0fdfa;border-radius:10px;cursor:pointer}
+#swapBtn:hover{background:#ccfbf1}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.quick button{border:1px solid #99f6e4;background:#f0fdfa;color:#115e59;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:.85rem}
+.quick button:hover{background:#ccfbf1}
+.result{background:#f0fdfa;border:1px solid #99f6e4;border-radius:12px;padding:18px;text-align:center;margin-top:16px}
+#resultText{font-size:1.45rem;font-weight:700;margin:0;color:#134e4a;word-break:break-word}
+.meta{color:#64748b;font-size:.85rem}
+button{font:inherit}
+#copyBtn,#resetRatesBtn{margin-top:10px;border:1px solid #0f766e;background:#0f766e;color:#fff;border-radius:10px;padding:8px 16px;cursor:pointer}
+#resetRatesBtn{background:#fff;color:#0f766e}
+.all,.history{list-style:none;margin:0;padding:0}
+.all li{display:flex;justify-content:space-between;padding:8px 10px;border-bottom:1px solid #f1f5f9;font-variant-numeric:tabular-nums}
+.all li.active{background:#f0fdfa;font-weight:700}
+.history li{padding:6px 10px;color:#475569;font-size:.9rem;border-bottom:1px solid #f8fafc}
+details{margin-top:20px}
+summary{cursor:pointer;font-weight:600;color:#115e59}
+#rateEditor{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+#rateEditor label{font-size:.82rem;font-weight:600;color:#334155;display:flex;flex-direction:column;gap:4px}
+#rateEditor input{font-size:.95rem;padding:7px 9px}
+.foot{color:#94a3b8;font-size:.8rem;text-align:center;margin:22px 0 0}
+@media(max-width:480px){#rateEditor{grid-template-columns:1fr}.card{padding:20px}}
