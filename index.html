@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter — VND, USD, EUR and more</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="card">
+  <h1>💱 Currency Converter</h1>
+  <p class="sub">Convert between 10 currencies. Rates are editable — type today's rate and it is saved on this device.</p>
+
+  <label class="field">Amount
+    <input id="amount" type="number" min="0" step="any" value="1000000">
+  </label>
+
+  <div class="pair">
+    <label class="field">From
+      <select id="fromCur"></select>
+    </label>
+    <button id="swapBtn" title="Swap currencies" aria-label="Swap currencies">⇄</button>
+    <label class="field">To
+      <select id="toCur"></select>
+    </label>
+  </div>
+
+  <div class="quick" id="quickAmounts"></div>
+
+  <section class="result">
+    <p id="resultText">—</p>
+    <p id="rateText" class="meta"></p>
+    <button id="copyBtn">Copy result</button>
+  </section>
+
+  <h2>All currencies</h2>
+  <ul id="allList" class="all"></ul>
+
+  <details>
+    <summary>Edit rates (units per 1 USD)</summary>
+    <p class="meta">Defaults are approximate. Edit any rate to match today's market; your rates stay in this browser.</p>
+    <div id="rateEditor"></div>
+    <button id="resetRatesBtn">Reset to defaults</button>
+  </details>
+
+  <h2>Recent conversions</h2>
+  <ul id="historyList" class="history"></ul>
+  <p class="foot">Static page · no account · rates and history saved on this device only</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
